@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kamchatka Wild — Авторские экспедиции на край света</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- НАВИГАЦИЯ -->
+  <header class="header">
+    <div class="container header-grid">
+      <a href="#hero" class="logo">
+        <span class="logo-icon">▲</span> KAMCHATKA<span class="accent">WILD</span>
+      </a>
+      <nav class="nav">
+        <a href="#about">О нас</a>
+        <a href="#tours">Маршруты</a>
+        <a href="#gallery">Атмосфера</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#booking">Контакты</a>
+      </nav>
+      <a href="#booking" class="btn btn-outline">Забронировать</a>
+    </div>
+  </header>
+
+  <!-- ЭКРАН 1: ГЛАВНЫЙ БАННЕР (HERO) -->
+  <section id="hero" class="screen hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Сезон 2026 открыт</span>
+        <h1>Земля огня, льда и Тихого океана</h1>
+        <p>Авторские экспедиции в мини-группах по вулканам, термальным источникам и диким бухтам Камчатки. Всё включено — от трансфера до вертолётных забросок.</p>
+        <div class="hero-actions">
+          <a href="#tours" class="btn btn-primary">Выбрать маршрут</a>
+          <a href="#about" class="btn btn-ghost">Как это проходит</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7+ лет</strong><span>водим группы</span></div>
+          <div><strong>12 чел.</strong><span>максимум в группе</span></div>
+          <div><strong>100%</strong><span>безопасность и гиды МЧС</span></div>
+        </div>
+      </div>
+
+      <!-- Встроенная векторная иллюстрация вулкана -->
+      <div class="hero-visual">
+        <svg viewBox="0 0 500 420" class="hero-svg">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1e293b"/>
+              <stop offset="100%" stop-color="#334155"/>
+            </linearGradient>
+            <linearGradient id="volcano" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#0f172a"/>
+              <stop offset="100%" stop-color="#1e293b"/>
+            </linearGradient>
+          </defs>
+          <rect width="500" height="420" rx="20" fill="url(#sky)"/>
+          <circle cx="380" cy="95" r="42" fill="#f97316" opacity="0.85"/>
+          <!-- Дальний вулкан -->
+          <polygon points="40,340 180,140 320,340" fill="#1e293b"/>
+          <polygon points="180,140 148,185 168,180 180,195 195,180 212,185" fill="#f8fafc"/>
+          <!-- Главный вулкан -->
+          <polygon points="140,360 310,110 480,360" fill="url(#volcano)"/>
+          <!-- Снежная шапка -->
+          <polygon points="310,110 265,176 288,168 310,188 332,168 355,176" fill="#ffffff"/>
+          <!-- Дымок из кратера -->
+          <path d="M310,105 Q325,75 305,55 T320,20" fill="none" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+          <!-- Океан на переднем плане -->
+          <rect y="340" width="500" height="80" fill="#0284c7" opacity="0.4"/>
+          <path d="M0,355 Q125,345 250,355 T500,355" fill="none" stroke="#38bdf8" stroke-width="3"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 2: О НАС И ПРЕИМУЩЕСТВА -->
+  <section id="about" class="screen section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Почему мы</span>
+        <h2>Путешествие без туристической суеты</h2>
+        <p>Мы продумываем логистику до мелочей, чтобы вы фокусировались только на природе.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🌋</div>
+          <h3>Секретные локации</h3>
+          <p>Показываем не только открыточные виды, но и дикие бухты, куда не доезжают большие автобусы.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚙</div>
+          <h3>Подготовленный транспорт</h3>
+          <p>Собственный автопарк подготовленных внедорожников и вахтовых КАМАЗов повышенной проходимости.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🦀</div>
+          <h3>Гастрономия края</h3>
+          <p>Свежайшие камчатские крабы, икра, уха на костре и дикоросы в каждом маршруте.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏕️</div>
+          <h3>Комфорт в дикой природе</h3>
+          <p>Тёплые кемпинги, просторные палатки с раскладушками и проверенные базы с термальными бассейнами.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 3: ПОПУЛЯРНЫЕ МАРШРУТЫ (КАРТОЧКИ) -->
+  <section id="tours" class="screen section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Маршруты 2026</span>
+        <h2>Выберите свою экспедицию</h2>
+        <p>Все туры подходят для участников со средней физической подготовкой.</p>
+      </div>
+
+      <div class="tours-grid">
+        <!-- Карточка 1 -->
+        <article class="tour-card">
+          <div class="tour-img bg-volcano">
+            <span class="tour-duration">8 дней / 7 ночей</span>
+          </div>
+          <div class="tour-body">
+            <div class="tour-tags">
+              <span>Трекинг</span>
+              <span>Вулканы</span>
+              <span>Океан</span>
+            </div>
+            <h3>Кольцо огненных гигантов</h3>
+            <p>Восхождение на Горелый и Мутновский, прогулка по Халактырскому пляжу с чёрным песком и морская прогулка к бухте Русская.</p>
+            <div class="tour-footer">
+              <div class="price">89 000 ₽ <span>/ чел.</span></div>
+              <a href="#booking" class="btn btn-primary btn-sm">Подробнее</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Карточка 2 -->
+        <article class="tour-card featured">
+          <div class="tour-img bg-ocean">
+            <span class="tour-duration">10 дней / 9 ночей</span>
+            <span class="tour-hit">Хит сезона</span>
+          </div>
+          <div class="tour-body">
+            <div class="tour-tags">
+              <span>Всё включено</span>
+              <span>Вертолёт</span>
+              <span>Медведи</span>
+            </div>
+            <h3>Большая Камчатская классика</h3>
+            <p>Курильское озеро с наблюдением за медведями, Долина Гейзеров, сплав по реке Быстрая с рыбалкой и купание в диких источниках.</p>
+            <div class="tour-footer">
+              <div class="price">145 000 ₽ <span>/ чел.</span></div>
+              <a href="#booking" class="btn btn-primary btn-sm">Подробнее</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Карточка 3 -->
+        <article class="tour-card">
+          <div class="tour-img bg-snow">
+            <span class="tour-duration">6 дней / 5 ночей</span>
+          </div>
+          <div class="tour-body">
+            <div class="tour-tags">
+              <span>Комфорт</span>
+              <span>Без рюкзаков</span>
+              <span>SPA</span>
+            </div>
+            <h3>Термальный релакс и океан</h3>
+            <p>Идеально для первого знакомства: проживание в SPA-отеле Паратунки, радиальные выезды на джипах, каякинг и дегустация морепродуктов.</p>
+            <div class="tour-footer">
+              <div class="price">74 000 ₽ <span>/ чел.</span></div>
+              <a href="#booking" class="btn btn-primary btn-sm">Подробнее</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 4: АТМОСФЕРА И ЭТАПЫ ПУТЕШЕСТВИЯ -->
+  <section id="gallery" class="screen section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Впечатления</span>
+        <h2>Что ждёт вас в пути</h2>
+      </div>
+
+      <!-- Асимметричная сетка галереи (Bento Grid) -->
+      <div class="bento-grid">
+        <div class="bento-item item-large">
+          <div class="bento-overlay">
+            <h3>Чёрный вулканический песок</h3>
+            <p>Берег Тихого океана, где волны разбиваются о застывшую лаву.</p>
+          </div>
+        </div>
+        <div class="bento-item item-tall">
+          <div class="bento-overlay">
+            <h3>Встреча с дикой природой</h3>
+            <p>Сивучи, косатки, топорки и бурые медведи в естественной среде.</p>
+          </div>
+        </div>
+        <div class="bento-item item-std1">
+          <div class="bento-overlay">
+            <h3>Горячие источники</h3>
+            <p>Купание под открытым небом с видом на заснеженные сопки.</p>
+          </div>
+        </div>
+        <div class="bento-item item-std2">
+          <div class="bento-overlay">
+            <h3>Восхождения к кратерам</h3>
+            <p>Фумаролы, кислотные озёра и панорама на 100 километров вокруг.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 5: ОТЗЫВЫ УЧАСТНИКОВ -->
+  <section id="reviews" class="screen section-gray">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Отзывы</span>
+        <h2>Истории наших путешественников</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>«Это была лучшая поездка в жизни! Гид Андрей знает каждый камень на маршруте, кормили нас как в мишленовском ресторане прямо посреди тундры. Увидели 6 медведей и китов!»</p>
+          <div class="reviewer">
+            <div class="avatar">ЕК</div>
+            <div>
+              <strong>Елена Ковалёва</strong>
+              <span>Москва • Тур «Большая классика»</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
